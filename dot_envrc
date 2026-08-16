@@ -1,0 +1,7 @@
+# .envrcと同じ階層に.envファイルがあれば読み込む
+if [ -f "$PWD/.env" ]; then
+    source "$PWD/.env"
+fi
+
+export GIT_USERNAME
+export GIT_TOKEN
