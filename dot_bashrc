@@ -120,3 +120,6 @@ fi
 . <(asdf completion bash)
 export PATH="$HOME/.asdf/shims:$PATH"
 
+# for direnv
+eval "$(direnv hook bash)"
+
